@@ -1,0 +1,10 @@
+
+[Unit]
+Description=Blockchain File Watcher
+
+[Service]
+ExecStart=/bin/bash watcher/file_watcher.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
